@@ -8,8 +8,14 @@
   </url>
   <url>
     <loc>https://14er-deaths.com/about.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://14er-deaths.com/map.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

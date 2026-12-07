@@ -1,4 +1,12 @@
 {
+  "name": "Deaths on Colorado Fourteeners (14ers)",
+  "short_name": "14er Deaths",
+  "description": "A sourced record of fatalities on Colorado's fourteeners.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#EFECE3",
+  "theme_color": "#1B1D18",
   "icons": [
     {
       "src": "/icon-192.png",
